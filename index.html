@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alomiry | بورتفوليو</title>
+  <meta name="description" content="مهندس كهربائي وطالب ماجستير هندسة حاسب، أحوّل البيانات إلى قرارات.">
+
+  <!-- بطاقة معاينة الرابط -->
+  <meta property="og:title" content="Alomiry | بيانات وأدوات رقمية">
+  <meta property="og:description" content="مهندس كهربائي وطالب ماجستير هندسة حاسب. أحوّل البيانات إلى قرارات.">
+  <meta property="og:image" content="https://alomiry.github.io/portfolio/assets/og-image.png">
+
+  <link rel="icon" href="assets/favicon.svg">
+
+  <!-- الخطوط -->
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Readex+Pro:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- 1. الشريط العلوي -->
+  <header class="header">
+    <nav class="container nav">
+      <a class="logo" href="#hero">Alomiry</a>
+      <ul class="nav-links">
+        <li><a href="#about">عنّي</a></li>
+        <li><a href="#skills">المهارات</a></li>
+        <li><a href="#projects">المشاريع</a></li>
+        <li><a href="#contact">التواصل</a></li>
+      </ul>
+      <button id="theme-btn" class="theme-btn">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. الواجهة -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <p id="greeting" class="badge">أهلاً بك</p>
+        <h1>Alomiry</h1>
+        <p class="role">أحوّل البيانات إلى قرارات</p>
+        <p class="bio">
+          مهندس كهربائي أشتغل في تشغيل شبكات التوزيع الكهربائية في منطقة مكة،
+          وطالب ماجستير هندسة حاسب في جامعة أم القرى.
+        </p>
+        <a href="#projects" class="btn">شاهد مشاريعي</a>
+      </div>
+    </section>
+
+    <!-- 3. عنّي -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>عنّي</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>نبذة</h3>
+            <p>خلفيتي هندسة كهربائية، وتعلمت تحليل البيانات بنفسي. أبني أدوات بـ Power BI وPython تسهّل الشغل اليومي.</p>
+          </div>
+          <div class="card">
+            <h3>التعليم</h3>
+            <p>بكالوريوس هندسة كهربائية، وماجستير هندسة حاسب (قيد الدراسة) في جامعة أم القرى.</p>
+          </div>
+          <div class="card">
+            <h3>العمل</h3>
+            <p>قطاع الطاقة: تشغيل وإشراف على شبكات التوزيع، وبيانات GIS، وتقارير تشغيلية.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. المهارات -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>المهارات</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>تحليل البيانات</h3>
+            <ul class="tags">
+              <li>Power BI</li>
+              <li>Power Query</li>
+              <li>DAX</li>
+              <li>Excel</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Power Platform</h3>
+            <ul class="tags">
+              <li>Power Apps</li>
+              <li>Power Automate</li>
+              <li>SharePoint</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>البرمجة والويب</h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Git</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. المشاريع -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>المشاريع</h2>
+        <div class="filters">
+          <button class="filter-btn active" data-category="all">الكل</button>
+          <button class="filter-btn" data-category="data">تحليل بيانات</button>
+          <button class="filter-btn" data-category="python">Python</button>
+          <button class="filter-btn" data-category="web">ويب</button>
+        </div>
+        <div id="projects-list" class="cards"></div>
+      </div>
+    </section>
+
+    <!-- 6. التواصل -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>التواصل</h2>
+        <div class="card center">
+          <p>تقدر تشوف مشاريعي وكودها على GitHub.</p>
+          <a class="btn" href="https://github.com/Alomiry" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. الشريط السفلي -->
+  <footer class="footer">
+    <p>© 2026 Alomiry · معسكر من الصفر إلى البورتفوليو</p>
+  </footer>
+
+</body>
+</html>

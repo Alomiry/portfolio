@@ -1,0 +1,229 @@
+/* ===== الألوان ===== */
+:root {
+  --primary: #0E6B5C;
+  --bg: #F6F8F7;
+  --card: #FFFFFF;
+  --border: #E1E7E5;
+  --text: #10201C;
+  --muted: #52625E;
+}
+
+/* الوضع الداكن: نغيّر نفس المتغيرات */
+body.dark {
+  --primary: #3CC2A7;
+  --bg: #0A1412;
+  --card: #12201D;
+  --border: #1F322E;
+  --text: #EEF5F3;
+  --muted: #98ABA6;
+}
+
+/* ===== الأساسيات ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: "Readex Pro", sans-serif;
+  margin: 0 0 0.5rem;
+}
+
+a {
+  color: var(--primary);
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ===== الشريط العلوي ===== */
+.header {
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.logo {
+  font-family: "Readex Pro", sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.theme-btn {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+/* ===== الواجهة ===== */
+.hero {
+  padding: 5rem 0;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--primary);
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+}
+
+.role {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.bio {
+  color: var(--muted);
+  max-width: 600px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ===== الأقسام والبطاقات ===== */
+.section {
+  padding: 3rem 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.3rem;
+}
+
+.card h3 {
+  color: var(--primary);
+}
+
+.card p {
+  color: var(--muted);
+}
+
+.center {
+  text-align: center;
+}
+
+/* ===== المهارات ===== */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tags li {
+  border: 1px solid var(--border);
+  padding: 0.2rem 0.8rem;
+  border-radius: 8px;
+}
+
+/* ===== المشاريع ===== */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-btn {
+  font-family: inherit;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+.project img {
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+}
+
+/* ===== الشريط السفلي ===== */
+.footer {
+  text-align: center;
+  padding: 2rem;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+
+/* ===== الجوال ===== */
+@media (max-width: 600px) {
+  .nav-links {
+    gap: 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
